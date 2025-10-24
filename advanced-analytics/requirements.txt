@@ -1,0 +1,89 @@
+# Core FastAPI and async support
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# Data processing and analysis
+pandas==2.1.3
+numpy==1.25.2
+scipy==1.11.4
+
+# Machine Learning and Deep Learning
+scikit-learn==1.3.2
+xgboost==2.0.2
+lightgbm==4.1.0
+tensorflow==2.14.0
+keras==2.14.0
+
+# Time series analysis
+prophet==1.1.5
+statsmodels==0.14.1
+
+# Statistical analysis
+arch==6.2.0
+pmdarima==2.0.4
+
+# Data visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.17.0
+bokeh==3.3.0
+
+# Elasticsearch for data retrieval
+elasticsearch==8.11.0
+
+# Redis for caching
+redis==5.0.1
+
+# Advanced ML libraries
+catboost==1.2
+optuna==3.4.0  # Hyperparameter optimization
+
+# Feature engineering
+featuretools==1.28.0
+tsfresh==0.20.2
+
+# Anomaly detection
+pyod==1.1.2
+anomaly-detection==0.1.0
+
+# Model interpretation
+shap==0.43.0
+lime==0.2.0.1
+
+# Model serialization and deployment
+joblib==1.3.2
+onnx==1.15.0
+onnxruntime==1.16.3
+
+# GPU support (optional)
+# cupy-cuda12x==12.3.0
+
+# Configuration management
+python-dotenv==1.0.0
+
+# Logging and monitoring
+structlog==23.2.0
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+isort==5.12.0
+
+# Jupyter for analysis
+jupyter==1.0.0
+ipykernel==6.26.0
+
+# API documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.8
+
+# Optional: For distributed computing
+dask==2023.12.1
+distributed==2023.12.1
+
+# Optional: For model monitoring
+evidently==0.4.8

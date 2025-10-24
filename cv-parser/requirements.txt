@@ -1,0 +1,37 @@
+# Core FastAPI and async support
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# Document processing
+pdfplumber==0.10.3
+python-docx==1.1.0
+Pillow==10.1.0
+opencv-python==4.8.1.78
+
+# OCR
+pytesseract==0.3.10
+
+# NLP and text processing
+spacy==3.7.2
+en-core-web-sm==3.7.0
+
+# Image processing
+numpy==1.25.2
+scikit-image==0.21.0
+
+# Utilities
+python-multipart==0.0.6
+aiofiles==23.2.1
+python-dateutil==2.8.2
+
+# Optional: For better text extraction
+pdf2image==1.17.0
+PyMuPDF==1.23.6
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+black==23.11.0
+flake8==6.1.0
